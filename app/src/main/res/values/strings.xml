@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">AuraWidgets</string>
+    <string name="widget_time_name">Aura Minimal Clock</string>
+    <string name="widget_time_desc">A purely aesthetic digital clock that blends with your wallpaper.</string>
+    <string name="widget_weather_name">Aura Hyper-Local Weather</string>
+    <string name="widget_weather_desc">Beautiful animations and local weather context.</string>
+    <string name="widget_system_name">Aura System Monitor</string>
+    <string name="widget_system_desc">Real-time stats of your RAM and battery usage.</string>
+    <string name="widget_calendar_name">Aura Sleek Agenda</string>
+    <string name="widget_calendar_desc">Upcoming events seamlessly shown on your home screen.</string>
+    <string name="widget_fitness_name">Aura Fitness Ring</string>
+    <string name="widget_fitness_desc">Track your steps visually with rings.</string>
+</resources>
